@@ -1,0 +1,10 @@
+Prueba de campo de texto para el activity main 
+
+Aquí va la descripción de la vista activity_main.kt:
+
+Como Scrum Master, quiero implementar la vista principal "activity_main.kt" para establecer la interfaz inicial de la aplicación, incorporando los componentes visuales definidos para el proyecto, con el objetivo de ofrecer una experiencia de usuario consistente y facilitar la integración de la lógica funcional en etapas posteriores. Durante esta etapa evaluaré el tamaño de avances dado por el equipo como desarrolladores internos en ECO-LIZER.
+
+Todos los avances relacionados al "activity_main.kt" a nivel fronted se trabajarán en el siguiente archivo de Figma:
+https://www.figma.com/design/14x6GVURkDxf8hqtdvDH8z/Prototipo-ECO-LIZER?node-id=0-1&p=f
+
+La implementación de la vista contempla la creación de los botones principales, la aplicación de la paleta de colores institucional y el cumplimiento de los lineamientos de diseño establecidos. Asimismo, el desarrollo será coordinado y validado en conjunto con el Product Owner y el equipo de desarrollo, utilizando las máquinas virtuales "RVM" como entorno de trabajo, garantizando la correcta integración de la interfaz y el cumplimiento de los estándares de calidad del proyecto.

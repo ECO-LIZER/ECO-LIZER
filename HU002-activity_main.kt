@@ -1,0 +1,1 @@
+Prueba de campo de texto para activity_main.kt
